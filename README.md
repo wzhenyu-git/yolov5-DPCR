@@ -12,7 +12,9 @@ This repository provides a lightweight YOLOv5-based detection framework and a co
 ├── DPCR_IMAGE_Pre/
 └── README.md
 ```
+---
 
+# The datasets used for training and testing are available at [Zenodo](https://doi.org/10.5281/zenodo.20339911).
 ---
 
 # 1. `ultra_yolo/`
